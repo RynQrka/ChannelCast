@@ -1,0 +1,59 @@
+# ==============================================================================
+# ChannelCast Docker Ignore Rules
+# ==============================================================================
+
+# 🔑 Secrets & Credentials (Never bake these into images!)
+.env
+.env.*
+*.env
+
+# 🤫 Active Sessions & Databases
+sessions/
+*.session
+*.session-journal
+data/
+*.db
+*.db-wal
+*.db-shm
+
+# 🐍 Python & Package Environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ruff_cache/
+
+# 📸 Local Scrapes & Temp Files
+tmp/
+/tmp/channelcast/
+*.mp4
+*.jpg
+*.jpeg
+*.webp
+*.heic
+
+# 🐙 Git & Repository Artifacts
+.git
+.gitignore
+.dockerignore
+.github/
+
+# 💻 IDEs and OS Metadata
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.log
+
+# 📑 Documentation (Keep the image clean and small)
+*.md
+docs/
+user_guide.md
+ChannelCast_User_Guide.md
+make_sessions.py
+commands.txt

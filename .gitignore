@@ -1,0 +1,55 @@
+# ==============================================================================
+# ChannelCast Git Ignore Rules
+# ==============================================================================
+
+# 🔑 Secrets & Configuration
+.env
+.env.local
+.env.*.local
+*.env
+
+
+# 🤫 Telegram & Instagram Session Cookies (Strict Security)
+sessions/
+*.session
+*.session-journal
+.instaloader/
+
+# 📸 Temporary Media Downloads & Scrapes
+tmp/
+/tmp/channelcast/
+*.mp4
+*.jpg
+*.jpeg
+*.webp
+*.heic
+
+# 🐍 Python & UV Package Artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+ENV/
+.uv/
+.pytest_cache/
+.ruff_cache/
+htmlcov/
+.tox/
+
+# 💻 System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+
+ChannelCast_User_Guide.md
+commands.txt
